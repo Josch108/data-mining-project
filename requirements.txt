@@ -1,0 +1,7 @@
+kafka-python
+pymongo
+pandas
+numpy
+python-dateutil
+matplotlib
+seaborn
